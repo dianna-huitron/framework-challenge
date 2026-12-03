@@ -1,3 +1,7 @@
+
+/* @import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap'); import from html instead */
+
+
 /* Color palette */
 :root {
     --primary-color: #102424;
@@ -6,3 +10,80 @@
     --background-color: #efe6d6;
     --text-color: #3a2e2a;
 }
+
+/* Base styles */
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: 'Italiana', serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--secondary-color);
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+    display: center;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* I asked claude for fixes in my current code and it gave me fixes 
+plus reccomendations on ways to improve the css based on my current html and design direction.
+I also made changes myself after such as sizing and more to my liking */
+
+/* Header */
+.site-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    padding: 24px 5%;
+}
+
+.logo img {
+    display: block;
+    width: 200px;
+    height: auto;
+}
+
+.site-header nav ul {
+    display: flex;
+    gap: 48px;
+    list-style: none;   /* removes bullets */
+    margin: 0;
+    padding: 0;
+}
+
+.site-header nav a {
+    text-transform: uppercase;
+    font-size: 1rem;
+    letter-spacing: 0.2em;
+}
+
+.site-header nav a:hover {
+    color: var(--accent-color);  /* stops Bootstrap's blue hover */
+}
+/* end of claude changes */
+
+/* buttons */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--background-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
