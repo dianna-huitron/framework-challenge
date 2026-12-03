@@ -1,0 +1,8 @@
+/* Color palette */
+:root {
+    --primary-color: #102424;
+    --secondary-color: #2f5d50;
+    --accent-color: #9e8b58;
+    --background-color: #efe6d6;
+    --text-color: #3a2e2a;
+}
