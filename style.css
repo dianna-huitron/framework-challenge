@@ -175,7 +175,7 @@ main section {
 }
 
 .about-link {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Italiana', serif;
     color: var(--secondary-color);
     text-transform: uppercase;
     letter-spacing: 0.12em;
@@ -220,6 +220,58 @@ main section {
     line-height: 1.7;
 }
 
+
+/* Collections Section */
+.collections-section {
+    background-color: var(--background-color);
+    padding: 80px 8%;
+}
+
+.collections-heading {
+    margin-bottom: 40px;
+}
+
+.collections-heading h2 {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-top: 15px;
+}
+
+/* Collection Images */
+.collection-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Collection Text */
+.collection-content {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    padding: 30px;
+}
+
+.collection-content h3 {
+    color: var(--background-color);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .collection-card img {
+        height: 280px;
+    }
+
+    .collections-heading h2 {
+        font-size: 2.3rem;
+    }
+}
+
+.cat-image {
+    object-position: center top;
+}
 
 /* Footer */
 .site-footer {
