@@ -20,14 +20,14 @@ body {
 }
 
 h1, h2, h3 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2.5rem;
     color: var(--secondary-color);
 }
 
 .logo img {
     width: 200px;
     height: auto;
-    display: center;
 }
 
 a {
@@ -87,3 +87,95 @@ I also made changes myself after such as sizing and more to my liking */
     border-color: var(--secondary-color);
 }
 
+
+
+/* Breathing room and centered text */
+main section {
+    padding: 100px 10%;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    font-size: 1.75rem;
+    font-weight: bold;
+    letter-spacing: 0.3em;
+    color: var(--accent-color);
+}
+
+/* Hero Section */
+.hero {
+    padding: 70px 6%;
+    background-color: var(--background-color);
+}
+
+.hero-content {
+    padding: 40px;
+}
+
+.hero h1 {
+    font-size: 3.8rem;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--accent-color);
+}
+
+.hero-description {
+    font-family: 'Italiana', serif;
+    font-size: 1.50rem;
+    line-height: 1.8;
+    max-width: 420px;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Hero button help from ai and own adjustments to help resize the button since it was using bootstrap defaults */
+.hero .btn-primary {
+    font-size: 1.25rem;        /* size of the words */
+    padding: 14px 32px;       /* space inside: top/bottom, left/right */
+    letter-spacing: 0.1em;
+    text-transform: uppercase;        
+}
+
+/* Mobile layout */
+@media (max-width: 991px) {
+    .hero-content {
+        padding: 30px 10px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        height: auto;
+    }
+}
+
+.about-section p,
+.discover-section p {
+    font-family: 'Italiana', serif;
+    font-size: 1.35rem;
+    font-style: bold;
+    font-weight: bold;
+    line-height: 1.7;
+}
