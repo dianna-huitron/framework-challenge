@@ -67,7 +67,7 @@ I also made changes myself after such as sizing and more to my liking */
 
 .site-header nav a {
     text-transform: uppercase;
-    font-size: 1rem;
+    font-size: 1.25rem;
     letter-spacing: 0.2em;
 }
 
@@ -219,3 +219,50 @@ main section {
     font-weight: bold;
     line-height: 1.7;
 }
+
+
+/* Footer */
+.site-footer {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    padding: 60px 20px 25px;
+    text-align: center;
+}
+
+.footer-logo {
+    width: 170px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.site-footer p {
+    font-family: 'Italiana', serif;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+.site-footer nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.site-footer nav a {
+    color: var(--background-color);
+    text-transform: uppercase;
+    font-family: 'Italiana', serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+}
+
+.site-footer nav a:hover {
+    color: var(--accent-color);
+}
+
+.site-footer .copyright {
+    font-size: 0.75rem;
+    margin-bottom: 0;
+    opacity: 0.7;
+}
+
